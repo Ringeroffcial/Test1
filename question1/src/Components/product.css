@@ -1,0 +1,41 @@
+.Style1{
+    background-color: beige;
+    color: black;
+    border-radius: 20px;
+    text-align: center;
+    height: 100%;
+}
+
+.Style1 li{
+    background-color: darkgray;
+    list-style: none;
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    margin: 15px;
+    box-shadow: 2px 3px 7px;
+
+}
+
+.Des{
+    width: 100%;
+    font-style: italic;
+    margin-left: 10px;
+    border: 2px solid rgb(99, 81, 113);
+    border-radius: 10px;
+    font-weight: 600;
+
+}
+.img{
+    border: 3px solid #245;
+    border-radius: 10px;
+    padding: 10px;
+}
+.price{
+    border: 3px solid #245;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 2px 4px;
+}
